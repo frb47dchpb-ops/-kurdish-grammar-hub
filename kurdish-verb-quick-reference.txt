@@ -1,0 +1,35 @@
+RÊZIMANA — KURDISH VERB QUICK REFERENCE
+========================================
+
+A starter sheet for comparing Sorani and Kurmanji forms.
+These are introductory examples, not a complete dialect grammar.
+
+SORANI (Arabic-based script)
+----------------------------
+خواردن       xwardin       to eat
+نووسین       nûsîn         to write
+دەنووسم      denûsim       I write / I am writing
+نووسیم       nûsîm         I wrote
+
+KURMANJI (Hawar Latin orthography)
+----------------------------------
+xwarin        xwarin        to eat
+nivîsîn       nivîsîn       to write
+Ez dinivîsim.               I write / I am writing
+Min nivîsî.                 I wrote
+
+READING A FORM
+--------------
+1. Identify the dialect and orthography.
+2. Locate the verb stem; do not assume every verb is regular.
+3. Identify prefixes and personal endings.
+4. Check transitivity and argument marking, especially in past clauses.
+5. Record the source variety and context before using a form in research.
+
+CAUTION
+-------
+Sorani and Kurmanji are not interchangeable paradigms. Agreement, stem
+alternations, and the analysis of infinitives/verbal nouns vary by dialect,
+sub-variety, and grammatical framework. Verify formal claims against a
+named grammar or corpus. The label چاوگی واوی should be interpreted within
+the specific Sorani grammatical tradition in which it is being used.
