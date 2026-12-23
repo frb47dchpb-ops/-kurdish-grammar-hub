@@ -1,0 +1,2 @@
+const stats = [{ value: '12+', label: 'illustrative paradigms' }, { value: '2', label: 'major dialect traditions' }, { value: '04', label: 'reference modules' }, { value: '01', label: 'printable quick reference' }];
+export default function Coverage() { return <section className="coverage"><div className="section-wrap coverage-inner"><p className="coverage-intro">A structured starting point<br/>for serious study.</p>{stats.map(item => <div className="stat" key={item.label}><strong>{item.value}</strong><span>{item.label}</span></div>)}</div></section>; }
